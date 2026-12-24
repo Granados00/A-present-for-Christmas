@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Christmas</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main id="experience">
+
+        <div id="scene"></div>
+
+        <div class="vignette"></div>
+
+        <section id="intro" class="screen">
+            <p class="eyebrow"></p>
+            <h1>UN DETALLE POR NAVIDAD</h1>
+            <p class="subtitle">Hay deseos que merecen convertirse en magia</p>
+
+            <button id="startButton">
+                <span class="star-symbol">✦</span>
+                Toca la estrella
+            </button>
+        </section>
+
+        <div id="chapterText" class="chapter hidden">
+            <p id="chapterTitle"></p>
+            <span id="chapterSubtitle"></span>
+        </div>
+
+        <div id="giftHint" class="gift-hint hidden">
+            Hay algo especial esperándote...
+            toca los regalos
+        </div>
+
+        <section id="giftModal" class="modal hidden">
+            <div class="modal-content">
+                <button id="closeGift" class="close-button" aria-label="Cerrar">×</button>
+                <h2 id="giftTitle">Para ti</h2>
+                <p id="giftMessage"></p>
+            </div>
+        </section>
+
+        <section id="ending" class="screen ending hidden">
+            <p class="eyebrow">Te deseo una</p>
+            <h2>Feliz navidad</h2>
+            <p>Y un próspero año nuevo</p>
+            <button id="replayButton">Volver a ver la magia</button>
+        </section>
+
+        <div id="loading">Preparando un detalle especial...</div>
+
+    </main>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
